@@ -1,25 +1,17 @@
-# ca premium - live-tested 2026-12-13
-# sources (github): proxifly/free-proxy-list, vakhov/fresh-proxy-list, proxyscrape v4 feeds
-# test: GET http://api.ipify.org/?format=json THROUGH each proxy, egress ip logged
-# only entries here answered a real request. egress == host on all of them (no geo laundering)
-#
-# --- datacenter, sub-400ms, https/http forward ---
-15.223.187.219:8085
-35.183.78.223:4838
-35.183.78.223:27517
+# ferchat egress - una salida por linea
+# formatos: host:puerto | http://host:puerto | socks5://host:puerto
+# las lineas con # se ignoran. la app relee este archivo al arrancar y cada 10 minutos.
+# generado 2026-12-13 04:30 - CONNECT+TLS probado contra tv.tionetxxus.dpdns.org desde el telefono
+# 10 nodos ca/jp: handshake real, respuesta real del host de la app
+# ---- ca ----
 3.96.141.200:37209
-3.96.141.200:44565
-3.96.141.200:8087
-#
-# --- residential (Bell / Videotron / CenturyLink CA), 650-900ms ---
-68.71.249.158:4145
-192.111.134.10:4145
-192.252.214.20:15864
-192.111.137.34:18765
-192.111.137.35:4145
-68.71.247.130:4145
-#
-# dropped on purpose:
-# 23.227.38.x / 23.227.39.x  listed CA, exit = 138.97.202.217 (BR) -> fake geo
-# 70.38.101.182:40000        exit = 104.28.214.50 (cloudflare warp) -> not CA
-# alive total from 185 candidates: 50, filtered to egress-clean: 12
+40.177.104.199:7415
+35.183.29.62:4851
+35.183.78.223:4838
+15.223.187.219:8085
+# ---- jp ----
+52.195.147.51:38333
+13.208.246.143:44736
+13.208.246.143:31230
+15.152.38.117:35269
+43.207.113.167:54719
