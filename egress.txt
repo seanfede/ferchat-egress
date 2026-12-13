@@ -1,17 +1,18 @@
 # ferchat egress - una salida por linea
 # formatos: host:puerto | http://host:puerto | socks5://host:puerto
 # las lineas con # se ignoran. la app relee este archivo al arrancar y cada 10 minutos.
-socks5://159.203.61.169:1080
-http://159.203.61.169:3128
-socks5://148.113.175.17:1090
-http://139.162.78.109:8080
-socks5://101.36.104.46:10808
-socks5://101.36.104.239:10808
-socks5://38.188.49.115:1080
-socks5://104.223.85.184:1080
-socks5://85.92.156.93:1080
-socks5://85.92.156.165:1080
-http://97.74.87.226:80
-socks5://139.162.78.109:1080
-http://116.58.162.45:3128
-socks5://45.77.27.98:10801
+# generado 2026-12-13 04:30 - CONNECT+TLS probado contra tv.tionetxxus.dpdns.org desde el telefono
+# 10 nodos ca/jp: handshake real, respuesta real del host de la app
+# ---- ca ----
+3.96.141.200:37209
+40.177.104.199:7415
+35.183.29.62:4851
+35.183.78.223:4838
+15.223.187.219:8085
+# ---- jp ----
+52.195.147.51:38333
+13.208.246.143:44736
+13.208.246.143:31230
+15.152.38.117:35269
+43.207.113.167:54719
+
